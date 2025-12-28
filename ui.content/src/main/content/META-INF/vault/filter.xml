@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/rans" mode="merge"/>
+    <filter root="/content/rans" mode="merge"/>
+    <filter root="/content/dam/rans" mode="merge"/>
+    <filter root="/content/experience-fragments/rans" mode="merge"/>
+</workspaceFilter>
